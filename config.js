@@ -27,12 +27,12 @@ window.BDAY_CONFIG = {
   portrait: "assets/images/IMG_20261224_175545.jpg.jpeg",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
+  from: "Your Vampire",              // your name. "" = your name is never shown anywhere
   replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-24",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
