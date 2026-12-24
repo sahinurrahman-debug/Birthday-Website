@@ -52,7 +52,7 @@ window.BDAY_CONFIG = {
   // To remove a photo, delete its line.
   photos: [
     { src: "assets/images/IMG_20261224_175430.jpg.jpeg", caption: "" },
-    { src: "assets/images/IMG_20261224_175612.jpg.jpeg, caption: "" },
+    { src: "assets/images/IMG_20261224_175612.jpg.jpeg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
