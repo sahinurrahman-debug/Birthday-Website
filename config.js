@@ -76,39 +76,39 @@ window.BDAY_CONFIG = {
   // Every word is shown exactly as you type it.
   message: `
 Today is...
-such a special
-so special day for you
+such a special✨
+so special day for you😎
 
-so why not..
+so why not?..😏
 Let's make it...
-the best celebration ever
+the best celebration ever🎉
 
 and let me share...
-a piece of happiness to you
+a piece of happiness to you🥰
 I made all this...
-as a birthday present to you
+as a birthday present to you🎁
 
 It has been 81 days..
-since we met..
+since we met..🫠
 and more days, months and years
 of being together to
-come noww...
+come noww...🌛
 
-May you always be lovely
+May you always be lovely🤗
 cheerful and never stop
 being your authentic wonderful self
-ever..
+ever..😈
 
-Will always ragebait you...
+Will always ragebait you...👻
 and be beside you forever
-anytime, anywhere & anyhow...
+anytime, anywhere & anyhow...👽
 
-fill this day with your most beautiful smile
-and make it the best memory..
+Fill this day with your most beautiful smile😊
+and make it the best memory..🦇
 
-lastly...
-I'd like to wish you one more time
-a very happy birthday! ❤️
+Lastly...
+I'd like to wish you one more time👾
+a very Happy Birthday! ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
