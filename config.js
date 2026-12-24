@@ -19,8 +19,8 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "Jiyaaa",        // her name, the way you'd write it in a sentence
+  nickname: "Cutieee",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
@@ -40,9 +40,9 @@ window.BDAY_CONFIG = {
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
+  age: 19,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
-  candles: 5,            // how many plain candles when age is null (1 to 9)
+  candles: 2,            // how many plain candles when age is null (1 to 9)
 
   /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
   // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
@@ -76,18 +76,10 @@ window.BDAY_CONFIG = {
   // Every word is shown exactly as you type it.
   message: `
 Today is...
-as beautiful as other days
+such a special
+so special day for you
 
-but you realize
-another year has gone
-in a blink of the eyes
-
-however
-Do you know..?
-today is just special
-so special to you
-
-that's why
+so why not..
 Let's make it...
 the best celebration ever
 
@@ -96,46 +88,27 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+It has been 81 days..
+since we met..
+and more days, months and years
+of being together to
+come noww...
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+May you always be lovely
+cheerful and never stop
+being your authentic wonderful self
+ever..
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+Will always ragebait you...
+and be beside you forever
+anytime, anywhere & anyhow...
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
-
-but...
-don't worry
-
-because...
-God has your back
-
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
-
-keep your spirit up
-enjoy every single moment...
-that you experience today
-
-fill it with your most beautiful smile
+fill this day with your most beautiful smile
 and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday babyy ❤️
+a very happy birthday! ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
